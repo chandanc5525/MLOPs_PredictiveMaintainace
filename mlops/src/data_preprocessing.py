@@ -5,6 +5,20 @@ from sklearn.compose import ColumnTransformer
 from sklearn.preprocessing import MinMaxScaler,OneHotEncoder
 from sklearn.impute import SimpleImputer,KNNImputer 
 from imblearn.over_sampling import SMOTE
+from pathlib import Path
+import pickle 
+import joblib
+
+# Define base path for the project
+path_lib = Path(__file__).parent.parent
+
+# Define paths for logs and models
+path_logs = path_lib / "logs"
+path_models = path_lib / "models"
+
+# Ensure directories exist
+path_logs.mkdir(parents=True, exist_ok=True)
+path_models.mkdir(parents=True, exist_ok=True)
 
 def data_preprocessing(df):
     try:
@@ -45,6 +59,12 @@ def data_preprocessing(df):
         # Step8: Use ColumnTransformer to concat numerical_pipeline and categorical_pipeline
         transformer = ColumnTransformer([('numerical_pipeline',numerical_pipeline,numerical_col),
                                          ('categorical_pipeline',categorical_pipeline,categorical_col)])
+        
+        # saving the transformer object for future use
+        transformer_path = path_models / "transformer.pkl"
+        with open(transformer_path, "wb") as f:
+            pickle.dump(transformer, f)
+            
         
         # Step9: Fit the transformer on train and test data
         X_train_transform = transformer.fit_transform(X_train) # Seen Data

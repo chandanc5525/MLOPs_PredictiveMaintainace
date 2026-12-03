@@ -94,3 +94,47 @@ Classification Report:
 weighted avg       0.99      0.99      0.99     15000
 
 2026-12-03 13:04:06 | INFO | __main__:main:53 | Model Evaluation Completed
+2026-12-03 15:54:34 | INFO | __main__:main:15 | Starting MLOps Pipeline
+2026-12-03 15:54:34 | INFO | __main__:main:18 | Starting Data Ingestion
+2026-12-03 15:54:34 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-03 15:54:34 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-03 15:54:34 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-03 15:54:34 | INFO | __main__:main:22 | Data Ingestion Completed: (50000, 30)
+2026-12-03 15:54:34 | INFO | __main__:main:27 | Starting Data Preprocessing
+2026-12-03 15:54:34 | INFO | src.data_preprocessing:data_preprocessing:25 | Data Preprocessing Started......
+2026-12-03 15:54:35 | INFO | src.data_preprocessing:data_preprocessing:28 | After dropping duplicated values: (50000, 30) 
+2026-12-03 15:54:35 | INFO | src.data_preprocessing:data_preprocessing:38 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-03 15:54:35 | INFO | src.data_preprocessing:data_preprocessing:46 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-03 15:54:35 | INFO | src.data_preprocessing:data_preprocessing:77 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-03 15:54:35 | INFO | src.data_preprocessing:data_preprocessing:81 | Data Preprocessing Completed Successfully...
+2026-12-03 15:54:35 | INFO | __main__:main:36 | Data Preprocessing Completed
+2026-12-03 15:54:35 | INFO | __main__:main:39 | Starting Model Building
+2026-12-03 15:55:43 | INFO | __main__:main:43 | Model Building Completed
+2026-12-03 15:55:43 | INFO | __main__:main:46 | Starting Model Prediction
+2026-12-03 15:55:43 | INFO | __main__:main:48 | Model Prediction Completed
+2026-12-03 15:55:43 | INFO | __main__:main:51 | Starting Model Evaluation
+2026-12-03 15:55:43 | INFO | src.model_evaluator:model_evaluator:26 | Model Evaluation Metrics:
+Accuracy: 0.9866666666666667
+Precision: 0.8997695852534562
+Recall: 0.8736017897091722
+F1 Score: 0.8864926220204313
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99     14106
+           1       0.90      0.87      0.89       894
+
+    accuracy                           0.99     15000
+   macro avg       0.95      0.93      0.94     15000
+weighted avg       0.99      0.99      0.99     15000
+
+2026-12-03 15:55:43 | INFO | __main__:main:53 | Model Evaluation Completed
