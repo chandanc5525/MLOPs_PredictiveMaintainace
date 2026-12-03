@@ -1,0 +1,443 @@
+2026-12-01 12:19:57 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 12:19:57 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 12:19:57 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 12:19:57 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 12:19:57 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 12:19:57 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 12:19:57 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 12:19:57 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 12:19:57 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 12:48:07 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 12:48:07 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 12:48:07 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 12:48:07 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 12:48:07 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 12:48:07 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 12:48:07 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 12:48:07 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 12:48:07 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 12:50:55 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 12:50:55 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 12:50:55 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 12:50:55 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 12:50:55 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 12:50:55 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 12:50:55 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 12:50:55 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 12:50:55 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 12:52:01 | INFO | src.model_predictor:model_predict:6 | Model Prediction Started......
+2026-12-01 12:52:01 | INFO | src.model_predictor:model_predict:11 | Model Prediction Completed......
+2026-12-01 13:05:13 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 13:05:13 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 13:05:13 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 13:05:13 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 13:05:14 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 13:05:14 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 13:05:14 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 13:05:14 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 13:05:14 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 13:06:20 | INFO | src.model_predictor:model_predict:6 | Model Prediction Started......
+2026-12-01 13:06:21 | INFO | src.model_predictor:model_predict:11 | Model Prediction Completed......
+2026-12-01 13:06:21 | INFO | src.model_evaluator:model_evaluate:9 | Model Evaluation Started......
+2026-12-01 13:06:21 | INFO | src.model_evaluator:model_evaluate:14 | Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.99      0.99      0.99     14106
+           1       0.90      0.82      0.86       894
+
+    accuracy                           0.98     15000
+   macro avg       0.95      0.91      0.93     15000
+weighted avg       0.98      0.98      0.98     15000
+
+2026-12-01 13:06:21 | INFO | src.model_evaluator:model_evaluate:15 | Confusion Matrix:
+[[14027    79]
+ [  160   734]]
+2026-12-01 13:06:21 | INFO | src.model_evaluator:model_evaluate:17 | Model Evaluation Completed......
+2026-12-01 13:23:16 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 13:23:17 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 13:23:17 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 13:23:17 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 13:23:17 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 13:23:17 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 13:23:17 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 13:23:17 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 13:23:17 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 13:24:45 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 13:24:45 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 13:24:45 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 13:24:45 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 13:24:45 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 13:24:45 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 13:24:45 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 13:24:45 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 13:24:45 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 13:24:46 | ERROR | src.model_builder:model_build:116 | Model building failed: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-filestore` tool migrates your existing data losslessly. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance. If the filesystem backend is required for your workflow, set `MLFLOW_ALLOW_FILE_STORE=true` to opt out of this exception.
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\main.py", line 15, in <module>
+    automl = model_build(
+             └ <function model_build at 0x000001D99D9C7F60>
+
+> File "C:\MLOPs_PredictiveMaintainace\mlops\src\model_builder.py", line 35, in model_build
+    mlflow.set_experiment("FLAML_Classification")
+    │      └ <function set_experiment at 0x000001D9A0CB0040>
+    └ <module 'mlflow' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\__init__.py'>
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\fluent.py", line 202, in set_experiment
+    client = TrackingServiceClient(_resolve_tracking_uri())
+             │                     └ <function _resolve_tracking_uri at 0x000001D9A01E00E0>
+             └ <class 'mlflow.tracking._tracking_service.client.TrackingServiceClient'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\client.py", line 98, in __init__
+    self.store
+    │    └ <property object at 0x000001D9A07CC9A0>
+    └ <mlflow.tracking._tracking_service.client.TrackingServiceClient object at 0x000001D99EDEA240>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\client.py", line 102, in store
+    return utils._get_store(self.tracking_uri)
+           │     │          │    └ 'file:///C:/MLOPs_PredictiveMaintainace/mlops/mlruns'
+           │     │          └ <mlflow.tracking._tracking_service.client.TrackingServiceClient object at 0x000001D99EDEA240>
+           │     └ <function _get_store at 0x000001D9A01E0680>
+           └ <module 'mlflow.tracking._tracking_service.utils' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\ml...
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\utils.py", line 266, in _get_store
+    return _tracking_store_registry.get_store(store_uri, artifact_uri)
+           │                        │         │          └ None
+           │                        │         └ 'file:///C:/MLOPs_PredictiveMaintainace/mlops/mlruns'
+           │                        └ <function TrackingStoreRegistry.get_store at 0x000001D9A01D3420>
+           └ <mlflow.tracking._tracking_service.registry.TrackingStoreRegistry object at 0x000001D9A01D7E60>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\registry.py", line 45, in get_store
+    return self._get_store_with_resolved_uri(resolved_store_uri, artifact_uri)
+           │    │                            │                   └ None
+           │    │                            └ 'file:///C:/MLOPs_PredictiveMaintainace/mlops/mlruns'
+           │    └ <functools._lru_cache_wrapper object at 0x000001D99F0A6B90>
+           └ <mlflow.tracking._tracking_service.registry.TrackingStoreRegistry object at 0x000001D9A01D7E60>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\registry.py", line 56, in _get_store_with_resolved_uri
+    return builder(store_uri=resolved_store_uri, artifact_uri=artifact_uri)
+           │                 │                                └ None
+           │                 └ 'file:///C:/MLOPs_PredictiveMaintainace/mlops/mlruns'
+           └ <function _get_file_store at 0x000001D9A01E0220>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\tracking\_tracking_service\utils.py", line 180, in _get_file_store
+    return FileStore(store_uri, store_uri)
+           │         │          └ 'file:///C:/MLOPs_PredictiveMaintainace/mlops/mlruns'
+           │         └ 'file:///C:/MLOPs_PredictiveMaintainace/mlops/mlruns'
+           └ <class 'mlflow.store.tracking.file_store.FileStore'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\store\tracking\file_store.py", line 254, in __init__
+    raise MlflowException(
+          └ <class 'mlflow.exceptions.MlflowException'>
+
+mlflow.exceptions.MlflowException: The filesystem tracking backend (e.g., './mlruns') is in maintenance mode and will not receive further updates. Please migrate to a database backend (e.g., 'sqlite:///mlflow.db') to access the latest MLflow features. The `mlflow migrate-filestore` tool migrates your existing data losslessly. See https://mlflow.org/docs/latest/self-hosting/migrate-from-file-store for migration guidance. If the filesystem backend is required for your workflow, set `MLFLOW_ALLOW_FILE_STORE=true` to opt out of this exception.
+2026-12-01 13:28:29 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 13:28:29 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 13:28:29 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 13:28:29 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 13:28:29 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 13:28:29 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 13:28:29 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 13:28:30 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 13:28:30 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 13:30:08 | INFO | __main__:main:13 | Starting MLOps Pipeline
+2026-12-01 13:30:08 | INFO | __main__:main:16 | Starting Data Ingestion
+2026-12-01 13:30:08 | INFO | src.data_ingestion:data_ingestion:21 | Data Ingestion Started.......
+2026-12-01 13:30:08 | INFO | src.data_ingestion:data_ingestion:23 | Data Ingestion Completed with (50000, 30)
+2026-12-01 13:30:08 | INFO | src.data_ingestion:data_ingestion:24 | Data Columns: Index(['record_id', 'timestamp', 'mine_id', 'conveyor_id', 'idler_id',
+       'vibration_rms', 'vibration_peak', 'vibration_kurtosis',
+       'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude',
+       'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature',
+       'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity',
+       'dust_concentration', 'moisture_level', 'operating_hours',
+       'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours',
+       'last_maintenance_hours', 'previous_failure_count',
+       'seal_condition_score', 'bearing_age_months', 'failure_within_7_days'],
+      dtype='str')
+2026-12-01 13:30:08 | INFO | __main__:main:20 | Data Ingestion Completed: (50000, 30)
+2026-12-01 13:30:08 | INFO | __main__:main:25 | Starting Data Preprocessing
+2026-12-01 13:30:08 | INFO | src.data_preprocessing:data_preprocessing:11 | Data Preprocessing Started......
+2026-12-01 13:30:08 | INFO | src.data_preprocessing:data_preprocessing:14 | After dropping duplicated values: (50000, 30) 
+2026-12-01 13:30:08 | INFO | src.data_preprocessing:data_preprocessing:24 | Independent Columns [X]: ['vibration_rms', 'vibration_peak', 'vibration_kurtosis', 'vibration_crest_factor', 'bpfo_amplitude', 'bpfi_amplitude', 'bsf_amplitude', 'ftf_amplitude', 'bearing_temperature', 'acoustic_level', 'rotational_speed', 'ambient_temperature', 'humidity', 'dust_concentration', 'moisture_level', 'operating_hours', 'conveyor_load', 'belt_speed', 'motor_current', 'lubrication_age_hours', 'last_maintenance_hours', 'previous_failure_count', 'seal_condition_score', 'bearing_age_months'] | Target Column [y]: failure_within_7_days
+2026-12-01 13:30:08 | INFO | src.data_preprocessing:data_preprocessing:32 | After data split into train and test : the train data --> (35000, 24) | test data --> (15000, 24)
+2026-12-01 13:30:08 | INFO | src.data_preprocessing:data_preprocessing:57 | Before balance the target column: (35000,) | After Balance the target column : (65760,)
+2026-12-01 13:30:08 | INFO | src.data_preprocessing:data_preprocessing:61 | Data Preprocessing Completed Successfully...
+2026-12-01 13:30:08 | INFO | __main__:main:34 | Data Preprocessing Completed
+2026-12-01 13:30:08 | INFO | __main__:main:37 | Starting Model Building
+2026-12-01 13:30:12 | INFO | src.model_builder:model_build:91 | Starting FLAML AutoML training
+2026-12-01 13:31:22 | ERROR | src.model_builder:model_build:170 | Model building failed: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['collections.OrderedDict', 'flaml.automl.contrib.histgb.HistGradientBoostingEstimator', 'flaml.automl.data.DataTransformer', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.ElasticNetEstimator', 'flaml.automl.model.ExtraTreesEstimator', 'flaml.automl.model.KNeighborsEstimator', 'flaml.automl.model.LGBMEstimator', 'flaml.automl.model.LRL1Classifier', 'flaml.automl.model.LRL2Classifier', 'flaml.automl.model.LassoLarsEstimator', 'flaml.automl.model.RandomForestEstimator', 'flaml.automl.model.SGDEstimator', 'flaml.automl.model.SVCEstimator', 'flaml.automl.model.SparkAFTSurvivalRegressionEstimator', 'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.SparkGLREstimator', 'flaml.automl.model.SparkLGBMEstimator', 'flaml.automl.model.SparkLinearRegressionEstimator', 'flaml.automl.model.SparkLinearSVCEstimator', 'flaml.automl.model.SparkNaiveBayesEstimator', 'flaml.automl.model.SparkRandomForestEstimator', 'flaml.automl.model.TransformersEstimator', 'flaml.automl.model.TransformersEstimatorModelSelection', 'flaml.automl.model.XGBoostLimitDepthEstimator', 'flaml.automl.model.XGBoostSklearnEstimator', 'flaml.automl.task.generic_task.GenericTask', 'lightgbm.basic.Booster', 'lightgbm.sklearn.LGBMClassifier'].
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 706, in _save_model
+    skops.io.load(output_path, trusted=skops_trusted_types)
+    │     │  │    │                    └ None
+    │     │  │    └ 'C:\\Users\\hp\\AppData\\Local\\Temp\\tmpyfb2klv3\\model\\model.skops'
+    │     │  └ <function load at 0x000001636EE311C0>
+    │     └ <module 'skops.io' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\skops\\io\\__init__.py'>
+    └ <module 'skops' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\skops\\__init__.py'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\skops\io\_persist.py", line 152, in load
+    audit_tree(tree, trusted=trusted)
+    │          │             └ None
+    │          └ <skops.io._general.ObjectNode object at 0x000001636EC7F620>
+    └ <function audit_tree at 0x000001636EBEF2E0>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\skops\io\_audit.py", line 63, in audit_tree
+    raise UntrustedTypesFoundException(unsafe)
+          │                            └ {'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.RandomForestEstimator', ...
+          └ <class 'skops.io.exceptions.UntrustedTypesFoundException'>
+
+skops.io.exceptions.UntrustedTypesFoundException: Untrusted types found in the file: ['collections.OrderedDict', 'flaml.automl.contrib.histgb.HistGradientBoostingEstimator', 'flaml.automl.data.DataTransformer', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.ElasticNetEstimator', 'flaml.automl.model.ExtraTreesEstimator', 'flaml.automl.model.KNeighborsEstimator', 'flaml.automl.model.LGBMEstimator', 'flaml.automl.model.LRL1Classifier', 'flaml.automl.model.LRL2Classifier', 'flaml.automl.model.LassoLarsEstimator', 'flaml.automl.model.RandomForestEstimator', 'flaml.automl.model.SGDEstimator', 'flaml.automl.model.SVCEstimator', 'flaml.automl.model.SparkAFTSurvivalRegressionEstimator', 'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.SparkGLREstimator', 'flaml.automl.model.SparkLGBMEstimator', 'flaml.automl.model.SparkLinearRegressionEstimator', 'flaml.automl.model.SparkLinearSVCEstimator', 'flaml.automl.model.SparkNaiveBayesEstimator', 'flaml.automl.model.SparkRandomForestEstimator', 'flaml.automl.model.TransformersEstimator', 'flaml.automl.model.TransformersEstimatorModelSelection', 'flaml.automl.model.XGBoostLimitDepthEstimator', 'flaml.automl.model.XGBoostSklearnEstimator', 'flaml.automl.task.generic_task.GenericTask', 'lightgbm.basic.Booster', 'lightgbm.sklearn.LGBMClassifier'].
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\main.py", line 65, in <module>
+    main()
+    └ <function main at 0x00000163117BA340>
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\main.py", line 39, in main
+    automl = model_build(
+             └ <function model_build at 0x000001632D5F31A0>
+
+> File "C:\MLOPs_PredictiveMaintainace\mlops\src\model_builder.py", line 94, in model_build
+    automl.fit(
+    │      └ <function AutoML.fit at 0x000001632A862340>
+    └ AutoML(allow_label_overlap=True, append_log=False, auto_augment=True,
+             custom_hp={}, cv_score_agg_func=None, early_stop...
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\automl\automl.py", line 2746, in fit
+    self._search()
+    │    └ <function AutoML._search at 0x000001632A8625C0>
+    └ AutoML(allow_label_overlap=True, append_log=False, auto_augment=True,
+             custom_hp={}, cv_score_agg_func=None, early_stop...
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\automl\automl.py", line 3500, in _search
+    self.mlflow_integration.pickle_and_log_automl_artifacts(
+    │    │                  └ <function MLflowIntegration.pickle_and_log_automl_artifacts at 0x000001632A49EA20>
+    │    └ <flaml.fabric.mlflow.MLflowIntegration object at 0x000001636E6CC770>
+    └ AutoML(allow_label_overlap=True, append_log=False, auto_augment=True,
+             custom_hp={}, cv_score_agg_func=None, early_stop...
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\fabric\mlflow.py", line 651, in pickle_and_log_automl_artifacts
+    self._log_pipeline(pipeline, "sklearn", "model", signature, run_id, estimator)
+    │    │             │                             │          │       └ 'lgbm'
+    │    │             │                             │          └ '69e66735224c4f07a3d5f02d3258ed8b'
+    │    │             │                             └ inputs: 
+    │    │             │                                 [Tensor('float64', (-1, 24))]
+    │    │             │                               outputs: 
+    │    │             │                                 ['failure_within_7_days': long (required)]
+    │    │             │                               params: 
+    │    │             │                                 None
+    │    │             │                               
+    │    │             └ Pipeline(steps=[('feature_transformer',
+    │    │                                <flaml.automl.data.DataTransformer object at 0x000001636E6CB3E0>),
+    │    │                ...
+    │    └ <function MLflowIntegration._log_pipeline at 0x000001632A49E980>
+    └ <flaml.fabric.mlflow.MLflowIntegration object at 0x000001636E6CC770>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\fabric\mlflow.py", line 598, in _log_pipeline
+    mlflow.sklearn.log_model(pipeline, pipeline_name, signature=signature)
+    │      │       │         │         │                        └ inputs: 
+    │      │       │         │         │                            [Tensor('float64', (-1, 24))]
+    │      │       │         │         │                          outputs: 
+    │      │       │         │         │                            ['failure_within_7_days': long (required)]
+    │      │       │         │         │                          params: 
+    │      │       │         │         │                            None
+    │      │       │         │         │                          
+    │      │       │         │         └ 'model'
+    │      │       │         └ Pipeline(steps=[('feature_transformer',
+    │      │       │                            <flaml.automl.data.DataTransformer object at 0x000001636E6CB3E0>),
+    │      │       │            ...
+    │      │       └ <function log_model at 0x000001632A8B3920>
+    │      └ <module 'mlflow.sklearn' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\sklearn\\__init__.py'>
+    └ <module 'mlflow' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\__init__.py'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 497, in log_model
+    return Model.log(
+           │     └ <classmethod(<function Model.log at 0x0000016329F691C0>)>
+           └ <class 'mlflow.models.model.Model'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\telemetry\track.py", line 32, in wrapper
+    result = func(*args, **kwargs)
+             │     │       └ {'artifact_path': 'model', 'name': None, 'flavor': <module 'mlflow.sklearn' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.ve...
+             │     └ (<class 'mlflow.models.model.Model'>,)
+             └ <function Model.log at 0x0000016329F69120>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\models\model.py", line 1228, in log
+    flavor.save_model(path=local_path, mlflow_model=mlflow_model, **kwargs)
+    │      │               │                        │               └ {'sk_model': Pipeline(steps=[('feature_transformer',
+    │      │               │                        │                                  <flaml.automl.data.DataTransformer object at 0x00000163...
+    │      │               │                        └ <mlflow.models.model.Model object at 0x000001636EBB7950>
+    │      │               └ 'C:\\Users\\hp\\AppData\\Local\\Temp\\tmpyfb2klv3\\model'
+    │      └ <function save_model at 0x000001632A8B37E0>
+    └ <module 'mlflow.sklearn' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\sklearn\\__init__.py'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 315, in save_model
+    _save_model(
+    └ <function _save_model at 0x000001632A8B3D80>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 709, in _save_model
+    raise MlflowException(
+          └ <class 'mlflow.exceptions.MlflowException'>
+
+mlflow.exceptions.MlflowException: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['collections.OrderedDict', 'flaml.automl.contrib.histgb.HistGradientBoostingEstimator', 'flaml.automl.data.DataTransformer', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.ElasticNetEstimator', 'flaml.automl.model.ExtraTreesEstimator', 'flaml.automl.model.KNeighborsEstimator', 'flaml.automl.model.LGBMEstimator', 'flaml.automl.model.LRL1Classifier', 'flaml.automl.model.LRL2Classifier', 'flaml.automl.model.LassoLarsEstimator', 'flaml.automl.model.RandomForestEstimator', 'flaml.automl.model.SGDEstimator', 'flaml.automl.model.SVCEstimator', 'flaml.automl.model.SparkAFTSurvivalRegressionEstimator', 'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.SparkGLREstimator', 'flaml.automl.model.SparkLGBMEstimator', 'flaml.automl.model.SparkLinearRegressionEstimator', 'flaml.automl.model.SparkLinearSVCEstimator', 'flaml.automl.model.SparkNaiveBayesEstimator', 'flaml.automl.model.SparkRandomForestEstimator', 'flaml.automl.model.TransformersEstimator', 'flaml.automl.model.TransformersEstimatorModelSelection', 'flaml.automl.model.XGBoostLimitDepthEstimator', 'flaml.automl.model.XGBoostSklearnEstimator', 'flaml.automl.task.generic_task.GenericTask', 'lightgbm.basic.Booster', 'lightgbm.sklearn.LGBMClassifier'].
+2026-12-01 13:31:46 | ERROR | __main__:main:56 | MLOps Pipeline Failed: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['collections.OrderedDict', 'flaml.automl.contrib.histgb.HistGradientBoostingEstimator', 'flaml.automl.data.DataTransformer', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.ElasticNetEstimator', 'flaml.automl.model.ExtraTreesEstimator', 'flaml.automl.model.KNeighborsEstimator', 'flaml.automl.model.LGBMEstimator', 'flaml.automl.model.LRL1Classifier', 'flaml.automl.model.LRL2Classifier', 'flaml.automl.model.LassoLarsEstimator', 'flaml.automl.model.RandomForestEstimator', 'flaml.automl.model.SGDEstimator', 'flaml.automl.model.SVCEstimator', 'flaml.automl.model.SparkAFTSurvivalRegressionEstimator', 'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.SparkGLREstimator', 'flaml.automl.model.SparkLGBMEstimator', 'flaml.automl.model.SparkLinearRegressionEstimator', 'flaml.automl.model.SparkLinearSVCEstimator', 'flaml.automl.model.SparkNaiveBayesEstimator', 'flaml.automl.model.SparkRandomForestEstimator', 'flaml.automl.model.TransformersEstimator', 'flaml.automl.model.TransformersEstimatorModelSelection', 'flaml.automl.model.XGBoostLimitDepthEstimator', 'flaml.automl.model.XGBoostSklearnEstimator', 'flaml.automl.task.generic_task.GenericTask', 'lightgbm.basic.Booster', 'lightgbm.sklearn.LGBMClassifier'].
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 706, in _save_model
+    skops.io.load(output_path, trusted=skops_trusted_types)
+    │     │  │    │                    └ None
+    │     │  │    └ 'C:\\Users\\hp\\AppData\\Local\\Temp\\tmpyfb2klv3\\model\\model.skops'
+    │     │  └ <function load at 0x000001636EE311C0>
+    │     └ <module 'skops.io' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\skops\\io\\__init__.py'>
+    └ <module 'skops' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\skops\\__init__.py'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\skops\io\_persist.py", line 152, in load
+    audit_tree(tree, trusted=trusted)
+    │          │             └ None
+    │          └ <skops.io._general.ObjectNode object at 0x000001636EC7F620>
+    └ <function audit_tree at 0x000001636EBEF2E0>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\skops\io\_audit.py", line 63, in audit_tree
+    raise UntrustedTypesFoundException(unsafe)
+          │                            └ {'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.RandomForestEstimator', ...
+          └ <class 'skops.io.exceptions.UntrustedTypesFoundException'>
+
+skops.io.exceptions.UntrustedTypesFoundException: Untrusted types found in the file: ['collections.OrderedDict', 'flaml.automl.contrib.histgb.HistGradientBoostingEstimator', 'flaml.automl.data.DataTransformer', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.ElasticNetEstimator', 'flaml.automl.model.ExtraTreesEstimator', 'flaml.automl.model.KNeighborsEstimator', 'flaml.automl.model.LGBMEstimator', 'flaml.automl.model.LRL1Classifier', 'flaml.automl.model.LRL2Classifier', 'flaml.automl.model.LassoLarsEstimator', 'flaml.automl.model.RandomForestEstimator', 'flaml.automl.model.SGDEstimator', 'flaml.automl.model.SVCEstimator', 'flaml.automl.model.SparkAFTSurvivalRegressionEstimator', 'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.SparkGLREstimator', 'flaml.automl.model.SparkLGBMEstimator', 'flaml.automl.model.SparkLinearRegressionEstimator', 'flaml.automl.model.SparkLinearSVCEstimator', 'flaml.automl.model.SparkNaiveBayesEstimator', 'flaml.automl.model.SparkRandomForestEstimator', 'flaml.automl.model.TransformersEstimator', 'flaml.automl.model.TransformersEstimatorModelSelection', 'flaml.automl.model.XGBoostLimitDepthEstimator', 'flaml.automl.model.XGBoostSklearnEstimator', 'flaml.automl.task.generic_task.GenericTask', 'lightgbm.basic.Booster', 'lightgbm.sklearn.LGBMClassifier'].
+
+
+During handling of the above exception, another exception occurred:
+
+
+Traceback (most recent call last):
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\main.py", line 65, in <module>
+    main()
+    └ <function main at 0x00000163117BA340>
+
+> File "C:\MLOPs_PredictiveMaintainace\mlops\main.py", line 39, in main
+    automl = model_build(
+             └ <function model_build at 0x000001632D5F31A0>
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\src\model_builder.py", line 94, in model_build
+    automl.fit(
+    │      └ <function AutoML.fit at 0x000001632A862340>
+    └ AutoML(allow_label_overlap=True, append_log=False, auto_augment=True,
+             custom_hp={}, cv_score_agg_func=None, early_stop...
+
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\automl\automl.py", line 2746, in fit
+    self._search()
+    │    └ <function AutoML._search at 0x000001632A8625C0>
+    └ AutoML(allow_label_overlap=True, append_log=False, auto_augment=True,
+             custom_hp={}, cv_score_agg_func=None, early_stop...
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\automl\automl.py", line 3500, in _search
+    self.mlflow_integration.pickle_and_log_automl_artifacts(
+    │    │                  └ <function MLflowIntegration.pickle_and_log_automl_artifacts at 0x000001632A49EA20>
+    │    └ <flaml.fabric.mlflow.MLflowIntegration object at 0x000001636E6CC770>
+    └ AutoML(allow_label_overlap=True, append_log=False, auto_augment=True,
+             custom_hp={}, cv_score_agg_func=None, early_stop...
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\fabric\mlflow.py", line 651, in pickle_and_log_automl_artifacts
+    self._log_pipeline(pipeline, "sklearn", "model", signature, run_id, estimator)
+    │    │             │                             │          │       └ 'lgbm'
+    │    │             │                             │          └ '69e66735224c4f07a3d5f02d3258ed8b'
+    │    │             │                             └ inputs: 
+    │    │             │                                 [Tensor('float64', (-1, 24))]
+    │    │             │                               outputs: 
+    │    │             │                                 ['failure_within_7_days': long (required)]
+    │    │             │                               params: 
+    │    │             │                                 None
+    │    │             │                               
+    │    │             └ Pipeline(steps=[('feature_transformer',
+    │    │                                <flaml.automl.data.DataTransformer object at 0x000001636E6CB3E0>),
+    │    │                ...
+    │    └ <function MLflowIntegration._log_pipeline at 0x000001632A49E980>
+    └ <flaml.fabric.mlflow.MLflowIntegration object at 0x000001636E6CC770>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\flaml\fabric\mlflow.py", line 598, in _log_pipeline
+    mlflow.sklearn.log_model(pipeline, pipeline_name, signature=signature)
+    │      │       │         │         │                        └ inputs: 
+    │      │       │         │         │                            [Tensor('float64', (-1, 24))]
+    │      │       │         │         │                          outputs: 
+    │      │       │         │         │                            ['failure_within_7_days': long (required)]
+    │      │       │         │         │                          params: 
+    │      │       │         │         │                            None
+    │      │       │         │         │                          
+    │      │       │         │         └ 'model'
+    │      │       │         └ Pipeline(steps=[('feature_transformer',
+    │      │       │                            <flaml.automl.data.DataTransformer object at 0x000001636E6CB3E0>),
+    │      │       │            ...
+    │      │       └ <function log_model at 0x000001632A8B3920>
+    │      └ <module 'mlflow.sklearn' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\sklearn\\__init__.py'>
+    └ <module 'mlflow' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\__init__.py'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 497, in log_model
+    return Model.log(
+           │     └ <classmethod(<function Model.log at 0x0000016329F691C0>)>
+           └ <class 'mlflow.models.model.Model'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\telemetry\track.py", line 32, in wrapper
+    result = func(*args, **kwargs)
+             │     │       └ {'artifact_path': 'model', 'name': None, 'flavor': <module 'mlflow.sklearn' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.ve...
+             │     └ (<class 'mlflow.models.model.Model'>,)
+             └ <function Model.log at 0x0000016329F69120>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\models\model.py", line 1228, in log
+    flavor.save_model(path=local_path, mlflow_model=mlflow_model, **kwargs)
+    │      │               │                        │               └ {'sk_model': Pipeline(steps=[('feature_transformer',
+    │      │               │                        │                                  <flaml.automl.data.DataTransformer object at 0x00000163...
+    │      │               │                        └ <mlflow.models.model.Model object at 0x000001636EBB7950>
+    │      │               └ 'C:\\Users\\hp\\AppData\\Local\\Temp\\tmpyfb2klv3\\model'
+    │      └ <function save_model at 0x000001632A8B37E0>
+    └ <module 'mlflow.sklearn' from 'C:\\MLOPs_PredictiveMaintainace\\mlops\\.venv\\Lib\\site-packages\\mlflow\\sklearn\\__init__.py'>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 315, in save_model
+    _save_model(
+    └ <function _save_model at 0x000001632A8B3D80>
+  File "C:\MLOPs_PredictiveMaintainace\mlops\.venv\Lib\site-packages\mlflow\sklearn\__init__.py", line 709, in _save_model
+    raise MlflowException(
+          └ <class 'mlflow.exceptions.MlflowException'>
+
+mlflow.exceptions.MlflowException: The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['collections.OrderedDict', 'flaml.automl.contrib.histgb.HistGradientBoostingEstimator', 'flaml.automl.data.DataTransformer', 'flaml.automl.model.CatBoostEstimator', 'flaml.automl.model.ElasticNetEstimator', 'flaml.automl.model.ExtraTreesEstimator', 'flaml.automl.model.KNeighborsEstimator', 'flaml.automl.model.LGBMEstimator', 'flaml.automl.model.LRL1Classifier', 'flaml.automl.model.LRL2Classifier', 'flaml.automl.model.LassoLarsEstimator', 'flaml.automl.model.RandomForestEstimator', 'flaml.automl.model.SGDEstimator', 'flaml.automl.model.SVCEstimator', 'flaml.automl.model.SparkAFTSurvivalRegressionEstimator', 'flaml.automl.model.SparkGBTEstimator', 'flaml.automl.model.SparkGLREstimator', 'flaml.automl.model.SparkLGBMEstimator', 'flaml.automl.model.SparkLinearRegressionEstimator', 'flaml.automl.model.SparkLinearSVCEstimator', 'flaml.automl.model.SparkNaiveBayesEstimator', 'flaml.automl.model.SparkRandomForestEstimator', 'flaml.automl.model.TransformersEstimator', 'flaml.automl.model.TransformersEstimatorModelSelection', 'flaml.automl.model.XGBoostLimitDepthEstimator', 'flaml.automl.model.XGBoostSklearnEstimator', 'flaml.automl.task.generic_task.GenericTask', 'lightgbm.basic.Booster', 'lightgbm.sklearn.LGBMClassifier'].
